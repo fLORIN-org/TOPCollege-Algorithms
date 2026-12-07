@@ -1,17 +1,14 @@
-<h1 align="center">📚 TOPCollege — Algorithms</h1>
+<h1 align="center">TOPCollege — Algorithms</h1>
 <p align="center"><b>Основы алгоритмизации и структуры данных</b></p>
 <p align="center">TOP Academy · 2026</p>
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Topics" src="https://img.shields.io/badge/Topics-11-2ea44f?style=for-the-badge">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
-## 📖 О репозитории
+##  О репозитории
 
 Домашние, практические и лабораторные работы по дисциплине «Основы алгоритмизации». Материалы распределены по темам учебного курса.
 
-## 📂 Содержание
+##  Содержание
 
 | № | Тема | Материалы |
 |:---:|---|---|
@@ -29,7 +26,7 @@
 
 Дополнительные материалы: [архив нераспределённых работ](./unclassified-originals/).
 
-## 💻 Файлы и внешняя сортировка
+##  Файлы и внешняя сортировка
 
 В разделе 11 представлены восемь задач по прямому доступу, индексам, слиянию, внешней сортировке и замещающему отбору.
 
@@ -47,7 +44,7 @@
 
 </details>
 
-## 🚀 Запуск
+##  Запуск
 
 ```bash
 git clone https://github.com/fLORIN-org/TOPCollege-Algorithms.git
@@ -57,7 +54,7 @@ cd "11-files-external-sort/Практика"
 python solve.py
 ```
 
-## 👨‍💻 Автор
+## Автор
 
 [FloRiN](https://github.com/fLORIN-org) · TOP Academy
 
