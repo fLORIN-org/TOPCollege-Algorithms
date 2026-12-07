@@ -35,15 +35,15 @@
 
 | Файл | Назначение |
 |---|---|
-| [calculations.md](./11-files-external-sort/calculations.md) | Расчётная часть |
-| [solve.py](./11-files-external-sort/solve.py) | Программная часть |
-| [results.json](./11-files-external-sort/results.json) | Результаты экспериментов |
-| [transfers.png](./11-files-external-sort/transfers.png) | Диаграмма передач |
+| [calculations.md](./11-files-external-sort/Практика/calculations.md) | Расчётная часть |
+| [solve.py](./11-files-external-sort/Практика/solve.py) | Программная часть |
+| [results.json](./11-files-external-sort/Практика/results.json) | Результаты экспериментов |
+| [transfers.png](./11-files-external-sort/Практика/transfers.png) | Диаграмма передач |
 
 <details>
 <summary>Диаграмма эксперимента</summary>
 
-![Диаграмма передач](./11-files-external-sort/transfers.png)
+![Диаграмма передач](./11-files-external-sort/Практика/transfers.png)
 
 </details>
 
@@ -53,7 +53,7 @@
 git clone https://github.com/fLORIN-org/TOPCollege-Algorithms.git
 cd TOPCollege-Algorithms
 python -m pip install matplotlib
-cd 11-files-external-sort
+cd "11-files-external-sort/Практика"
 python solve.py
 ```
 
