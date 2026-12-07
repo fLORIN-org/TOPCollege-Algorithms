@@ -1,0 +1,92 @@
+{
+  "1": {
+    "address": 3468800,
+    "record": 12345
+  },
+  "2": {
+    "index_entries": 1000,
+    "verified": 1000
+  },
+  "3": {
+    "min": 1992,
+    "max": 1999,
+    "mean": 1997.95
+  },
+  "4": [
+    [
+      11,
+      33,
+      44,
+      55,
+      22,
+      31,
+      43,
+      56
+    ],
+    [
+      11,
+      33,
+      44,
+      55,
+      22,
+      31,
+      43,
+      56
+    ],
+    [
+      11,
+      22,
+      31,
+      33,
+      43,
+      44,
+      55,
+      56
+    ]
+  ],
+  "5": {
+    "two_phase_opens": 102,
+    "one_phase_opens": 70
+  },
+  "6": {
+    "random": {
+      "runs": 500224,
+      "merge_passes": 19,
+      "mean_run": 1.9991044012282497
+    },
+    "sorted": {
+      "runs": 1,
+      "merge_passes": 0,
+      "mean_run": 1000000.0
+    },
+    "almost": {
+      "runs": 165109,
+      "merge_passes": 18,
+      "mean_run": 6.056605030616138
+    }
+  },
+  "7": {
+    "random": {
+      "mean_run": 1960.7843137254902,
+      "runs_total": 510
+    },
+    "almost": {
+      "mean_run": 5847.953216374269,
+      "runs_total": 171
+    }
+  },
+  "8": {
+    "binary": {
+      "transfers": 1600000,
+      "merge_phases": 7
+    },
+    "multiway": {
+      "transfers": 400000,
+      "merge_phases": 1
+    },
+    "replacement": {
+      "transfers": 400000,
+      "merge_phases": 1
+    }
+  }
+}
